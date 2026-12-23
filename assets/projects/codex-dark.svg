@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="CodeX">
+  <defs>
+    <pattern id="cx-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.75" fill="#263449" fill-opacity="0.45"/>
+    </pattern>
+    <radialGradient id="cx-glow-dark" cx="78%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.130"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cx-clip-dark">
+      <rect x="0.5" y="0.5" width="799" height="449" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cx-clip-dark)">
+    <rect width="800" height="450" fill="#111827"/>
+    <rect width="800" height="450" fill="url(#cx-grid-dark)" opacity="0.55"/>
+    <rect width="800" height="450" fill="url(#cx-glow-dark)"/>
+    <rect x="0" y="0" width="800" height="2.4" fill="#58A6FF" fill-opacity="0.75"/>
+    <!-- Card Header -->
+    <text x="36" y="42" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#58A6FF" letter-spacing="1.4">CLOUD CODE EDITOR</text>
+    <text x="36" y="70" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="650" fill="#E6EDF3" letter-spacing="-0.4">CodeX</text>
+    <rect x="614" y="31" width="150" height="26" rx="13" fill="#161E2C" stroke="#283548" stroke-width="1"/>
+    <text x="689" y="48" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9CA9BC">5 IDE themes</text>
+    <line x1="36" y1="88" x2="764" y2="88" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Left Pane: Minimalist Code Editor -->
+    <rect x="36" y="112" width="444" height="272" rx="12" fill="#161E2C" stroke="#283548" stroke-width="1.15"/>
+    <!-- Editor Top Tab Bar -->
+    <path d="M36,124 Q36,112 48,112 L468,112 Q480,112 480,124 L480,148 L36,148 Z" fill="#131A26"/>
+    <line x1="36" y1="148" x2="480" y2="148" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="54" cy="130" r="4" fill="#6B7A90" fill-opacity="0.45"/>
+    <circle cx="68" cy="130" r="4" fill="#6B7A90" fill-opacity="0.45"/>
+    <circle cx="82" cy="130" r="4" fill="#6B7A90" fill-opacity="0.45"/>
+    <rect x="104" y="118" width="128" height="30" rx="6" fill="#161E2C" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="118" cy="133" r="3" fill="#58A6FF"/>
+    <text x="128" y="137" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#E6EDF3">sandbox.ts</text>
+    <text x="462" y="134" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#6B7A90">10 languages</text>
+
+    <!-- Line Numbers & Syntax Highlighted Code -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <text x="52" y="176" fill="#6B7A90">1</text>
+      <text x="52" y="199" fill="#6B7A90">2</text>
+      <text x="52" y="222" fill="#6B7A90">3</text>
+      <text x="52" y="245" fill="#6B7A90">4</text>
+      <text x="52" y="268" fill="#6B7A90">5</text>
+      <text x="52" y="291" fill="#6B7A90">6</text>
+      <text x="52" y="314" fill="#6B7A90">7</text>
+      <text x="52" y="337" fill="#6B7A90">8</text>
+      <text x="52" y="360" fill="#6B7A90">9</text>
+
+      <!-- Active Line Subtle Highlight -->
+      <rect x="70" y="253" width="400" height="22" rx="4" fill="#58A6FF" fill-opacity="0.09"/>
+
+      <text x="76" y="176"><tspan fill="#6B7A90">// Convex-synced collaborative snippet</tspan></text>
+      <text x="76" y="199"><tspan fill="#C4B5FD">export async function</tspan> <tspan fill="#58A6FF">execute</tspan><tspan fill="#9CA9BC">(</tspan><tspan fill="#E6EDF3">lang</tspan><tspan fill="#9CA9BC">:</tspan> <tspan fill="#64DFC5">string</tspan><tspan fill="#9CA9BC">) {</tspan></text>
+      <text x="92" y="222"><tspan fill="#C4B5FD">const</tspan> <tspan fill="#E6EDF3">theme</tspan> <tspan fill="#9CA9BC">=</tspan> <tspan fill="#64DFC5">"midnight-studio"</tspan><tspan fill="#9CA9BC">;</tspan></text>
+      <text x="92" y="245"><tspan fill="#C4B5FD">const</tspan> <tspan fill="#E6EDF3">run</tspan> <tspan fill="#9CA9BC">=</tspan> <tspan fill="#C4B5FD">await</tspan> <tspan fill="#58A6FF">dispatch</tspan><tspan fill="#9CA9BC">({</tspan></text>
+      <text x="108" y="268"><tspan fill="#E6EDF3">language</tspan><tspan fill="#9CA9BC">:</tspan> <tspan fill="#E6EDF3">lang</tspan><tspan fill="#9CA9BC">,</tspan> <tspan fill="#E6EDF3">timeout</tspan><tspan fill="#9CA9BC">:</tspan> <tspan fill="#F59E0B">5000</tspan><tspan fill="#9CA9BC">,</tspan></text>
+      <text x="108" y="291"><tspan fill="#E6EDF3">share</tspan><tspan fill="#9CA9BC">:</tspan> <tspan fill="#F59E0B">true</tspan><tspan fill="#9CA9BC">,</tspan> <tspan fill="#E6EDF3">theme</tspan></text>
+      <text x="92" y="314"><tspan fill="#9CA9BC">});</tspan></text>
+      <text x="92" y="337"><tspan fill="#C4B5FD">return</tspan> <tspan fill="#E6EDF3">run</tspan><tspan fill="#9CA9BC">.</tspan><tspan fill="#E6EDF3">stdout</tspan><tspan fill="#9CA9BC">;</tspan></text>
+      <text x="76" y="360"><tspan fill="#9CA9BC">}</tspan></text>
+    </g>
+
+    <!-- Right Pane: Execution Terminal Output -->
+    <rect x="498" y="112" width="266" height="272" rx="12" fill="#0A0E14" stroke="#283548" stroke-width="1.15"/>
+    <path d="M498,124 Q498,112 510,112 L752,112 Q764,112 764,124 L764,148 L498,148 Z" fill="#131A26"/>
+    <line x1="498" y1="148" x2="764" y2="148" stroke="#1E293B" stroke-width="1"/>
+    <text x="516" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#9CA9BC" letter-spacing="0.8">OUTPUT</text>
+    <rect x="688" y="120" width="60" height="20" rx="10" fill="#1E3A38" fill-opacity="0.72"/>
+    <text x="718" y="133.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#64DFC5">EXIT 0</text>
+
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      <text x="516" y="180" fill="#58A6FF">$ codex run sandbox.ts</text>
+      <text x="516" y="210" fill="#6B7A90">runtime  · TypeScript</text>
+      <text x="516" y="232" fill="#6B7A90">auth     · Clerk session</text>
+      <text x="516" y="254" fill="#6B7A90">store    · Convex realtime</text>
+      <line x1="516" y1="274" x2="746" y2="274" stroke="#1E293B" stroke-width="1"/>
+      <text x="516" y="300" fill="#64DFC5">✓ Execution succeeded</text>
+      <text x="516" y="324" fill="#9CA9BC">Snippet saved &amp; shareable</text>
+      <text x="516" y="352" fill="#6B7A90">&gt; _</text>
+      <rect x="530" y="341" width="7" height="13" rx="1" fill="#58A6FF" fill-opacity="0.85">
+        <animate attributeName="opacity" values="0.9;0.15;0.9" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Bottom Theme Swatch Strip inside editor margin -->
+    <g transform="translate(332, 125)">
+      <circle cx="0" cy="5" r="3.5" fill="#64DFC5" fill-opacity="0.85"/>
+      <circle cx="13" cy="5" r="3.5" fill="#818CF8" fill-opacity="0.85"/>
+      <circle cx="26" cy="5" r="3.5" fill="#58A6FF" fill-opacity="0.85"/>
+      <circle cx="39" cy="5" r="3.5" fill="#F59E0B" fill-opacity="0.85"/>
+    </g>
+    <line x1="36" y1="402" x2="764" y2="402" stroke="#1E293B" stroke-width="1"/>
+    <text x="36" y="426" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6B7A90">Next.js 15 · Convex · Clerk · TypeScript</text>
+    <text x="764" y="426" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9CA9BC">snippets · stats · live run</text>
+  </g>
+  <rect x="0.5" y="0.5" width="799" height="449" rx="16" fill="none" stroke="#283548" stroke-width="1"/>
+</svg>
