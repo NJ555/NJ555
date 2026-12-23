@@ -2,9 +2,9 @@
 
 <!-- Header Banner (Dark/Light Adaptive — Obsidian & Bioluminescent Slate) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:131B2E,100:0F292E&height=190&section=header&text=Neeraj%20Jayaswal&fontSize=50&fontColor=E6EDF3&fontAlignY=37&desc=Building%20Reliable%20AI%20Systems%20%E2%80%A2%20Intelligent%20Software&descSize=17&descColor=64DFC5&descAlignY=62&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,45:EFF6FF,100:CCFBF1&height=190&section=header&text=Neeraj%20Jayaswal&fontSize=50&fontColor=1F2328&fontAlignY=37&desc=Building%20Reliable%20AI%20Systems%20%E2%80%A2%20Intelligent%20Software&descSize=17&descColor=0D9488&descAlignY=62&animation=fadeIn" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:131B2E,100:0F292E&height=190&section=header&text=Neeraj%20Jayaswal&fontSize=50&fontColor=E6EDF3&fontAlignY=37&desc=Building%20Reliable%20AI%20Systems%20%E2%80%A2%20Intelligent%20Software&descSize=17&descColor=64DFC5&descAlignY=62&animation=fadeIn" alt="Neeraj Jayaswal — Building Reliable AI Systems & Intelligent Software" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C45:131B2E%2C100:0F292E&height=190&section=header&text=Neeraj%20Jayaswal&fontSize=50&fontColor=E6EDF3&fontAlignY=37&desc=Building%20Reliable%20AI%20Systems%20%E2%80%A2%20Intelligent%20Software&descSize=17&descColor=64DFC5&descAlignY=62&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF%2C45:EFF6FF%2C100:CCFBF1&height=190&section=header&text=Neeraj%20Jayaswal&fontSize=50&fontColor=1F2328&fontAlignY=37&desc=Building%20Reliable%20AI%20Systems%20%E2%80%A2%20Intelligent%20Software&descSize=17&descColor=0D9488&descAlignY=62&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C45:131B2E%2C100:0F292E&height=190&section=header&text=Neeraj%20Jayaswal&fontSize=50&fontColor=E6EDF3&fontAlignY=37&desc=Building%20Reliable%20AI%20Systems%20%E2%80%A2%20Intelligent%20Software&descSize=17&descColor=64DFC5&descAlignY=62&animation=fadeIn" alt="Neeraj Jayaswal — Building Reliable AI Systems & Intelligent Software" />
 </picture>
 
 <!-- Subtle Adaptive Role Line (760px width prevents character clipping) -->
@@ -159,9 +159,9 @@
     <td><strong>Languages & Developer Tools</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,c,ts,js,git,linux,mongodb&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,c,ts,js,git,linux,mongodb&theme=light" />
-        <img height="32" src="https://skillicons.dev/icons?i=py,cpp,c,ts,js,git,linux,mongodb&theme=dark" alt="Python, C++, C, TypeScript, JavaScript, Git, Linux, MongoDB" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cc%2Cts%2Cjs%2Cgit%2Clinux%2Cmongodb&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cc%2Cts%2Cjs%2Cgit%2Clinux%2Cmongodb&theme=light" />
+        <img height="32" src="https://skillicons.dev/icons?i=py%2Ccpp%2Cc%2Cts%2Cjs%2Cgit%2Clinux%2Cmongodb&theme=dark" alt="Python, C++, C, TypeScript, JavaScript, Git, Linux, MongoDB" />
       </picture>
     </td>
   </tr>
@@ -207,7 +207,7 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F292E,50:131B2E,100:0D1117&height=80&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:CCFBF1,50:EFF6FF,100:FFFFFF&height=80&section=footer" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F292E,50:131B2E,100:0D1117&height=80&section=footer" alt="" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F292E%2C50:131B2E%2C100:0D1117&height=80&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:CCFBF1%2C50:EFF6FF%2C100:FFFFFF&height=80&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F292E%2C50:131B2E%2C100:0D1117&height=80&section=footer" alt="" />
 </picture>
