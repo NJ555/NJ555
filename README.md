@@ -102,6 +102,13 @@
 </table>
 
 <!-- START_OSS -->
+
+## Open-Source Contributions
+
+| Repository | Pull Request | Status |
+| :--- | :--- | :--- |
+| `crewAIInc/crewAI` | [#11465 fix(flow): escape terminal control characters in human review output (#11456)](https://github.com/crewAIInc/crewAI/pull/11465) | Open |
+
 <!-- END_OSS -->
 
 <br />
